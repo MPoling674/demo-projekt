@@ -6,7 +6,7 @@ Ein kleines Testprojekt zum Ausprobieren von Pull Requests.
 
 Dieses Projekt enthält einfache Hilfsfunktionen für den täglichen Gebrauch.
 
-## Instalation
+## Installation
 
 ```bash
 npm install
